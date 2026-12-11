@@ -86,9 +86,8 @@ This is an educational prototype, not a certified fire suppression system. The H
 
 Department of Electronics and Communication Engineering, Amrita Vishwa Vidyapeetham.
 
-- Prajesh K
 - A. M. Kaushik Reddy
-- P. V. Praneeth
+
 
 ## Future work
 
